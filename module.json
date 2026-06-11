@@ -1,0 +1,35 @@
+{
+    "id": "moulinette",
+    "title": "Moulinette Media Search (한국어)",
+    "description": "강력하고 다재다능한 검색 엔진. 보유한 콘텐츠를 손쉽게 찾고, 인터넷(Moulinette Cloud, Game Icons 등)의 콘텐츠를 둘러보고 검색하세요. 한국어 번역본.",
+    "version": "2.3.4",
+    "packs": [],
+    "relationships": {},
+    "scripts": [],
+    "compatibility": {
+        "minimum": "13",
+        "verified": "14",
+        "maximum": "14"
+    },
+    "languages": [
+        {
+            "lang": "en",
+            "name": "English",
+            "path": "languages/en.json"
+        },
+        {
+            "lang": "ko",
+            "name": "한국어",
+            "path": "languages/ko.json"
+        }
+    ],
+    "styles": [
+        "style.css"
+    ],
+    "esmodules": [
+        "scripts/module.js"
+    ],
+    "url": "https://github.com/sepi-toolbox/moulinette-foundryvtt-module-ko",
+    "manifest": "https://raw.githubusercontent.com/sepi-toolbox/moulinette-foundryvtt-module-ko/main/module.json",
+    "download": "https://github.com/sepi-toolbox/moulinette-foundryvtt-module-ko/archive/refs/heads/main.zip"
+}
